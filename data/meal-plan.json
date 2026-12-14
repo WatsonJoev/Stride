@@ -1,0 +1,63 @@
+[
+ {
+  "t": "9:00 AM",
+  "n": "Breakfast",
+  "d": "40 g oats (4 heaped tbsp) cooked in 250 ml toned milk \u00b7 2 boiled eggs \u00b7 10 g almonds or peanuts \u00b7 1 date",
+  "k": 520,
+  "p": 28,
+  "c": 48,
+  "f": 25,
+  "s": "3 idli + 1 cup sambar + 2 boiled eggs",
+  "x": "Honey: 1 tsp adds ~20 kcal."
+ },
+ {
+  "t": "12:30 PM",
+  "n": "Lunch",
+  "d": "150 g cooked rice (1 level cup) \u00b7 150 ml sambar \u00b7 100 g chicken pepper-fry or curry (1 tsp oil) \u00b7 100 g vegetable poriyal \u00b7 100 g curd",
+  "k": 640,
+  "p": 46,
+  "c": 70,
+  "f": 20,
+  "s": "2 chapatis instead of rice; egg curry (2 eggs + 2 whites) instead of chicken"
+ },
+ {
+  "t": "3:00 PM",
+  "n": "Pre-workout",
+  "d": "1 medium banana \u00b7 water \u00b7 black coffee or tea optional",
+  "k": 105,
+  "p": 1,
+  "c": 27,
+  "f": 0,
+  "s": "1 apple or 2 small dates"
+ },
+ {
+  "t": "5:00 PM",
+  "n": "Post-workout",
+  "d": "2 boiled eggs + 2 egg whites \u00b7 150 g curd",
+  "k": 270,
+  "p": 25,
+  "c": 8,
+  "f": 14,
+  "s": "100 g grilled chicken + 1 fruit, or 1 cup chana sundal + curd"
+ },
+ {
+  "t": "8:30 PM",
+  "n": "Dinner",
+  "d": "2 oil-free chapatis \u00b7 100 g chicken curry (1 tsp oil) \u00b7 1 katori dal (150 ml) \u00b7 100 g vegetable sabzi",
+  "k": 585,
+  "p": 46,
+  "c": 68,
+  "f": 15,
+  "s": "1 cup rice instead of chapatis; 2-egg curry instead of chicken"
+ },
+ {
+  "t": "11:30 PM",
+  "n": "Night snack \u00b7 optional",
+  "d": "30 g roasted chana, or buttermilk + 1 fruit",
+  "k": 110,
+  "p": 6,
+  "c": 17,
+  "f": 2,
+  "s": "Skip it on low-hunger nights (menu drops to ~2,120 kcal)"
+ }
+]

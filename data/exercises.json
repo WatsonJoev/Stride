@@ -1,0 +1,615 @@
+{
+ "chestpress": {
+  "n": "Machine chest press",
+  "m": "Chest \u00b7 front shoulders \u00b7 triceps",
+  "k": "c",
+  "r": 120,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Set the seat so handles sit at mid-chest",
+   "Back and head stay on the pad",
+   "Press out in 2 s, lower in 3 s",
+   "Stop just short of locking the elbows"
+  ],
+  "err": [
+   "Arching the lower back off the pad",
+   "Shrugging the shoulders",
+   "Bouncing out of the bottom"
+  ],
+  "alt": "inclinepress"
+ },
+ "inclinepress": {
+  "n": "Incline machine press",
+  "m": "Upper chest \u00b7 shoulders \u00b7 triceps",
+  "k": "c",
+  "r": 120,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Back flat on the pad, ribs down",
+   "Press up and slightly in",
+   "Control the lowering"
+  ],
+  "err": [
+   "Over-arching to lift more",
+   "Flaring elbows straight out"
+  ],
+  "alt": "chestpress"
+ },
+ "pulldown": {
+  "n": "Lat pulldown",
+  "m": "Lats \u00b7 upper back \u00b7 biceps",
+  "k": "c",
+  "r": 120,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Thigh pad snug",
+   "Lean back only slightly",
+   "Pull the bar to the upper chest, elbows down",
+   "Let the arms straighten fully on the way up"
+  ],
+  "err": [
+   "Leaning far back and swinging",
+   "Pulling behind the neck",
+   "Shrugging"
+  ],
+  "alt": "ngpulldown"
+ },
+ "ngpulldown": {
+  "n": "Neutral-grip pulldown",
+  "m": "Lats \u00b7 mid back \u00b7 biceps",
+  "k": "c",
+  "r": 120,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Palms facing each other",
+   "Chest tall, pull handles to the collarbone",
+   "Pause, then a 3 s return"
+  ],
+  "err": [
+   "Rocking the torso",
+   "Cutting the range short"
+  ],
+  "alt": "pulldown"
+ },
+ "csrow": {
+  "n": "Chest-supported row",
+  "m": "Mid back \u00b7 lats \u00b7 rear shoulders",
+  "k": "c",
+  "r": 120,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Chest stays on the pad for the whole set",
+   "Pull elbows back past the ribs",
+   "Squeeze shoulder blades for 1 s"
+  ],
+  "err": [
+   "Lifting the chest off the pad",
+   "Jerking the weight"
+  ],
+  "alt": "machinerow"
+ },
+ "machinerow": {
+  "n": "Machine row (chest pad)",
+  "m": "Mid back \u00b7 lats \u00b7 biceps",
+  "k": "c",
+  "r": 120,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Set the chest pad so arms just reach the handles",
+   "Drive elbows back",
+   "Slow return"
+  ],
+  "err": [
+   "Leaning back to finish reps",
+   "Rounding the shoulders forward at the end"
+  ],
+  "alt": "csrow"
+ },
+ "dbpress": {
+  "n": "Seated dumbbell shoulder press",
+  "m": "Shoulders \u00b7 triceps",
+  "k": "c",
+  "r": 120,
+  "inc": 1,
+  "u": "reps",
+  "cues": [
+   "Bench at 80\u201385\u00b0 with your back on the pad",
+   "Press up in line with the ears",
+   "Lower to chin height"
+  ],
+  "err": [
+   "Arching to finish reps",
+   "Pressing with no back support"
+  ],
+  "alt": "latraise"
+ },
+ "latraise": {
+  "n": "Seated lateral raise",
+  "m": "Side shoulders",
+  "k": "a",
+  "r": 60,
+  "inc": 1,
+  "u": "reps",
+  "cues": [
+   "Sit tall, back supported if possible",
+   "Raise to shoulder height, slight elbow bend",
+   "Lower in 3 s"
+  ],
+  "err": [
+   "Swinging the torso",
+   "Shrugging as you lift"
+  ],
+  "alt": "facepull"
+ },
+ "facepull": {
+  "n": "Cable face pull",
+  "m": "Rear shoulders \u00b7 upper back",
+  "k": "a",
+  "r": 60,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Rope at face height, staggered stance",
+   "Pull towards the forehead, hands apart",
+   "Hold 1 s"
+  ],
+  "err": [
+   "Leaning back",
+   "Using the lower back to pull"
+  ],
+  "alt": "revfly"
+ },
+ "revfly": {
+  "n": "Reverse pec deck",
+  "m": "Rear shoulders \u00b7 upper back",
+  "k": "a",
+  "r": 60,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Chest on the pad",
+   "Arms slightly bent, sweep back",
+   "Pause, return slowly"
+  ],
+  "err": [
+   "Using momentum",
+   "Shrugging"
+  ],
+  "alt": "facepull"
+ },
+ "pushdown": {
+  "n": "Cable triceps pushdown",
+  "m": "Triceps",
+  "k": "a",
+  "r": 60,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Stand tall with a slight knee bend",
+   "Elbows pinned to your sides",
+   "Full lockout, slow return"
+  ],
+  "err": [
+   "Leaning over the bar",
+   "Elbows drifting forward"
+  ],
+  "alt": "ohext"
+ },
+ "ohext": {
+  "n": "Seated cable overhead extension",
+  "m": "Triceps (long head)",
+  "k": "a",
+  "r": 60,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Sit with back supported, facing away from the cable",
+   "Elbows point forward",
+   "Straighten the arms overhead"
+  ],
+  "err": [
+   "Arching the back",
+   "Flaring the elbows"
+  ],
+  "alt": "pushdown"
+ },
+ "curl": {
+  "n": "Seated dumbbell curl",
+  "m": "Biceps",
+  "k": "a",
+  "r": 60,
+  "inc": 1,
+  "u": "reps",
+  "cues": [
+   "Sit with your back supported",
+   "Elbows by your sides",
+   "Lower in 3 s"
+  ],
+  "err": [
+   "Swinging",
+   "Leaning back"
+  ],
+  "alt": "hammer"
+ },
+ "hammer": {
+  "n": "Seated hammer curl",
+  "m": "Biceps \u00b7 forearms",
+  "k": "a",
+  "r": 60,
+  "inc": 1,
+  "u": "reps",
+  "cues": [
+   "Palms face each other",
+   "Keep the upper arm still",
+   "Slow lowering"
+  ],
+  "err": [
+   "Swinging the weights"
+  ],
+  "alt": "curl"
+ },
+ "deadbug": {
+  "n": "Dead bug",
+  "m": "Deep core \u00b7 trunk control",
+  "k": "core",
+  "r": 45,
+  "inc": 0,
+  "u": "reps/side",
+  "cues": [
+   "Lie on your back, knees over hips, arms up",
+   "Keep the lower back gently on the floor",
+   "Slowly lower the opposite arm and leg",
+   "Breathe out as you reach"
+  ],
+  "err": [
+   "Back arching off the floor",
+   "Moving fast"
+  ],
+  "alt": "birddog"
+ },
+ "birddog": {
+  "n": "Bird dog",
+  "m": "Back extensors \u00b7 glutes \u00b7 core",
+  "k": "core",
+  "r": 45,
+  "inc": 0,
+  "u": "reps/side",
+  "cues": [
+   "Hands and knees, spine neutral",
+   "Reach the opposite arm and leg long, hold 5\u20138 s",
+   "Hips stay level"
+  ],
+  "err": [
+   "Lifting the leg too high and arching",
+   "Rotating the hips"
+  ],
+  "alt": "deadbug"
+ },
+ "sideplank": {
+  "n": "Side plank (from knees)",
+  "m": "Obliques \u00b7 side core \u00b7 hips",
+  "k": "core",
+  "r": 45,
+  "inc": 0,
+  "u": "s/side",
+  "cues": [
+   "Elbow under shoulder, knees bent",
+   "Lift hips into a straight line",
+   "Move to straight legs from phase 3 if easy"
+  ],
+  "err": [
+   "Hips sagging",
+   "Holding your breath"
+  ],
+  "alt": "deadbug"
+ },
+ "sts": {
+  "n": "Box sit-to-stand",
+  "m": "Quads \u00b7 glutes",
+  "k": "c",
+  "r": 90,
+  "inc": 0,
+  "u": "reps",
+  "cues": [
+   "Bench at knee height or higher",
+   "Feet hip-width, sit back and touch lightly",
+   "Stand by driving through the whole foot"
+  ],
+  "err": [
+   "Dropping onto the bench",
+   "Knees caving in"
+  ],
+  "alt": "legpress"
+ },
+ "gobletbox": {
+  "n": "Goblet box squat",
+  "m": "Quads \u00b7 glutes \u00b7 core",
+  "k": "c",
+  "r": 120,
+  "inc": 2,
+  "u": "reps",
+  "cues": [
+   "Hold a dumbbell at the chest",
+   "Sit back to a box at knee height",
+   "Chest up, stand tall"
+  ],
+  "err": [
+   "Rounding at the bottom",
+   "Going below the box"
+  ],
+  "alt": "sts"
+ },
+ "legpress": {
+  "n": "Leg press (controlled range)",
+  "m": "Quads \u00b7 glutes",
+  "k": "c",
+  "r": 150,
+  "inc": 5,
+  "u": "reps",
+  "cues": [
+   "Feet mid-to-high on the platform, hip-width",
+   "Lower until knees reach ~90\u00b0, hips never curl off the seat",
+   "Push through the heels"
+  ],
+  "err": [
+   "Going so deep the lower back rounds",
+   "Slamming the knees straight"
+  ],
+  "alt": "gobletbox"
+ },
+ "legcurl": {
+  "n": "Seated leg curl",
+  "m": "Hamstrings",
+  "k": "a",
+  "r": 75,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Knee lined up with the machine pivot",
+   "Thigh pad snug",
+   "Curl fully, 3 s return"
+  ],
+  "err": [
+   "Hips lifting off the seat",
+   "Letting the weight drop"
+  ],
+  "alt": "bridge"
+ },
+ "legext": {
+  "n": "Leg extension",
+  "m": "Quads",
+  "k": "a",
+  "r": 75,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Knee at the pivot, back on the pad",
+   "Straighten and hold 1 s",
+   "Lower slowly"
+  ],
+  "err": [
+   "Kicking the weight up",
+   "Lifting the hips"
+  ],
+  "alt": "sts"
+ },
+ "bridge": {
+  "n": "Glute bridge",
+  "m": "Glutes \u00b7 hamstrings",
+  "k": "a",
+  "r": 60,
+  "inc": 0,
+  "u": "reps",
+  "cues": [
+   "Feet flat, knees bent",
+   "Squeeze the glutes, lift hips to a straight line",
+   "Hold 2 s at the top"
+  ],
+  "err": [
+   "Arching the lower back to go higher",
+   "Pushing through the toes"
+  ],
+  "alt": "hipthrust"
+ },
+ "hipthrust": {
+  "n": "Machine hip thrust",
+  "m": "Glutes",
+  "k": "c",
+  "r": 120,
+  "inc": 5,
+  "u": "reps",
+  "cues": [
+   "Upper back on the pad, ribs down",
+   "Drive the hips up with the glutes, chin tucked",
+   "Pause 1 s"
+  ],
+  "err": [
+   "Over-extending the lower back at the top"
+  ],
+  "alt": "bridge"
+ },
+ "pullthrough": {
+  "n": "Cable pull-through",
+  "m": "Glutes \u00b7 hamstrings (hip hinge)",
+  "k": "a",
+  "r": 75,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Face away from a low cable, rope between the legs",
+   "Hinge at the hips with a flat back",
+   "Stand by squeezing the glutes"
+  ],
+  "err": [
+   "Rounding the back",
+   "Leaning back at lockout"
+  ],
+  "alt": "bridge",
+  "hinge": 1
+ },
+ "backext": {
+  "n": "45\u00b0 back extension (bodyweight)",
+  "m": "Glutes \u00b7 back extensors",
+  "k": "a",
+  "r": 75,
+  "inc": 0,
+  "u": "reps",
+  "cues": [
+   "Pad just below the hip bones",
+   "Hinge down with a flat back",
+   "Rise to a straight line only"
+  ],
+  "err": [
+   "Swinging up past neutral",
+   "Adding load too early"
+  ],
+  "alt": "pullthrough",
+  "hinge": 1
+ },
+ "stepup": {
+  "n": "Low step-up (hand support)",
+  "m": "Quads \u00b7 glutes \u00b7 balance",
+  "k": "c",
+  "r": 90,
+  "inc": 1,
+  "u": "reps/side",
+  "cues": [
+   "Box 20\u201330 cm, hold a rail",
+   "Whole foot on the step",
+   "Drive up through the front heel"
+  ],
+  "err": [
+   "Pushing off the back foot",
+   "Knee caving in"
+  ],
+  "alt": "sts"
+ },
+ "splitsquat": {
+  "n": "Supported split squat",
+  "m": "Quads \u00b7 glutes",
+  "k": "c",
+  "r": 120,
+  "inc": 1,
+  "u": "reps/side",
+  "cues": [
+   "Hold a rail, long stance",
+   "Drop the back knee straight down",
+   "Torso upright"
+  ],
+  "err": [
+   "Short stance that loads the knee",
+   "Leaning forward"
+  ],
+  "alt": "stepup"
+ },
+ "abduction": {
+  "n": "Machine hip abduction",
+  "m": "Outer glutes",
+  "k": "a",
+  "r": 60,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Sit tall, back on the pad",
+   "Press knees out, pause",
+   "Slow return"
+  ],
+  "err": [
+   "Rocking the torso"
+  ],
+  "alt": "bridge"
+ },
+ "calf": {
+  "n": "Seated calf raise",
+  "m": "Calves",
+  "k": "a",
+  "r": 60,
+  "inc": 2.5,
+  "u": "reps",
+  "cues": [
+   "Pad on the lower thighs",
+   "Full stretch, then rise high",
+   "1 s pause at each end"
+  ],
+  "err": [
+   "Bouncing"
+  ],
+  "alt": "standcalf"
+ },
+ "standcalf": {
+  "n": "Supported calf raise",
+  "m": "Calves",
+  "k": "a",
+  "r": 60,
+  "inc": 0,
+  "u": "reps",
+  "cues": [
+   "Hold a rail or counter",
+   "Rise high, lower in 3 s",
+   "Go single-leg once 20 reps is easy"
+  ],
+  "err": [
+   "Bouncing",
+   "Rolling out to the little toes"
+  ],
+  "alt": "calf"
+ },
+ "inclinepush": {
+  "n": "Incline push-up",
+  "m": "Chest \u00b7 triceps \u00b7 core",
+  "k": "c",
+  "r": 75,
+  "inc": 0,
+  "u": "reps",
+  "cues": [
+   "Hands on a counter or sturdy table",
+   "Body in one straight line",
+   "Lower the chest to the edge"
+  ],
+  "err": [
+   "Hips sagging",
+   "Elbows flared wide"
+  ],
+  "alt": "wallpush"
+ },
+ "wallpush": {
+  "n": "Wall push-up",
+  "m": "Chest \u00b7 triceps",
+  "k": "a",
+  "r": 60,
+  "inc": 0,
+  "u": "reps",
+  "cues": [
+   "Hands on the wall at shoulder height",
+   "Body straight",
+   "Slow lowering"
+  ],
+  "err": [
+   "Hips piking"
+  ],
+  "alt": "inclinepush"
+ },
+ "bandrow": {
+  "n": "Band or towel row",
+  "m": "Upper back \u00b7 biceps",
+  "k": "a",
+  "r": 60,
+  "inc": 0,
+  "u": "reps",
+  "cues": [
+   "Anchor a band at chest height",
+   "Pull the elbows back and squeeze",
+   "Slow return"
+  ],
+  "err": [
+   "Leaning back"
+  ],
+  "alt": "wallpush"
+ }
+}

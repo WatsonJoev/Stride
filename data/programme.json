@@ -1,0 +1,197 @@
+{
+ "plans": {
+  "UA": {
+   "n": "Upper A",
+   "t": "gym",
+   "f": "Chest \u00b7 back \u00b7 shoulders \u00b7 core",
+   "s": [
+    [
+     "chestpress"
+    ],
+    [
+     "pulldown"
+    ],
+    [
+     "csrow"
+    ],
+    [
+     "deadbug"
+    ],
+    [
+     "latraise"
+    ],
+    [
+     "facepull"
+    ],
+    [
+     "pushdown"
+    ],
+    [
+     "curl"
+    ]
+   ]
+  },
+  "LA": {
+   "n": "Lower A",
+   "t": "gym",
+   "f": "Quads \u00b7 glutes \u00b7 hamstrings \u00b7 core",
+   "s": [
+    [
+     "sts",
+     "gobletbox:2"
+    ],
+    [
+     "legcurl"
+    ],
+    [
+     "bridge",
+     "hipthrust:2"
+    ],
+    [
+     "sideplank"
+    ],
+    [
+     "legpress:2"
+    ],
+    [
+     "legext"
+    ],
+    [
+     "calf"
+    ]
+   ]
+  },
+  "UB": {
+   "n": "Upper B",
+   "t": "gym",
+   "f": "Back \u00b7 upper chest \u00b7 arms \u00b7 core",
+   "s": [
+    [
+     "inclinepress"
+    ],
+    [
+     "ngpulldown"
+    ],
+    [
+     "machinerow"
+    ],
+    [
+     "birddog"
+    ],
+    [
+     "revfly"
+    ],
+    [
+     "dbpress:2"
+    ],
+    [
+     "hammer"
+    ],
+    [
+     "ohext"
+    ]
+   ]
+  },
+  "LB": {
+   "n": "Lower B",
+   "t": "gym",
+   "f": "Legs \u00b7 hip hinge \u00b7 balance \u00b7 core",
+   "s": [
+    [
+     "legpress"
+    ],
+    [
+     "legcurl"
+    ],
+    [
+     "bridge",
+     "pullthrough:2",
+     "backext:3"
+    ],
+    [
+     "birddog"
+    ],
+    [
+     "stepup",
+     "splitsquat:3"
+    ],
+    [
+     "abduction"
+    ],
+    [
+     "standcalf"
+    ]
+   ]
+  },
+  "HOME": {
+   "n": "Home strength",
+   "t": "home",
+   "f": "Optional \u00b7 bodyweight + 20\u201330 min walk",
+   "s": [
+    [
+     "inclinepush"
+    ],
+    [
+     "sts"
+    ],
+    [
+     "bandrow"
+    ],
+    [
+     "bridge"
+    ],
+    [
+     "birddog"
+    ],
+    [
+     "sideplank"
+    ],
+    [
+     "standcalf"
+    ]
+   ]
+  },
+  "REST": {
+   "n": "Rest & recover",
+   "t": "rest",
+   "f": "Easy walk \u00b7 mobility \u00b7 sleep",
+   "s": []
+  }
+ },
+ "weekly_schedule_mon_to_sun": [
+  "UA",
+  "LA",
+  "HOME",
+  "UB",
+  "LB",
+  "HOME",
+  "REST"
+ ],
+ "phases": [
+  {
+   "n": "Re-entry",
+   "w": "1\u20134",
+   "rir": "3\u20134"
+  },
+  {
+   "n": "Build",
+   "w": "5\u201310",
+   "rir": "2\u20133"
+  },
+  {
+   "n": "Strength",
+   "w": "11\u201318",
+   "rir": "2"
+  },
+  {
+   "n": "Consolidate",
+   "w": "19\u201324",
+   "rir": "1\u20132"
+  }
+ ],
+ "deload_weeks": [
+  10,
+  18,
+  24
+ ]
+}
